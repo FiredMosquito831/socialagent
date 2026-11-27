@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "socialagent-marketplace",
+  "version": "1.0.0",
+  "description": "Research-backed social posting skill for X, Reddit, LinkedIn, Facebook and secondary channels.",
+  "owner": {
+    "name": "FiredMosquito831",
+    "url": "https://github.com/FiredMosquito831"
+  },
+  "plugins": [
+    {
+      "name": "socialagent",
+      "description": "Drafts platform-native posts, adapts one idea across channels, chooses tags, runs pre-post QA, and tracks downstream outcomes. Requires human approval before publishing.",
+      "source": ".",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": [
+        "social-media",
+        "community",
+        "posting",
+        "content",
+        "marketing"
+      ]
+    }
+  ]
+}

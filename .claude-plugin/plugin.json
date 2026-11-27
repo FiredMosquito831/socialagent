@@ -1,0 +1,23 @@
+{
+  "name": "socialagent",
+  "displayName": "Social Agent",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Research-backed social posting skill for X, Reddit, LinkedIn, Facebook and secondary channels. Drafts, adapts, checks, tags and measures posts with human approval before publishing.",
+  "author": {
+    "name": "FiredMosquito831",
+    "url": "https://github.com/FiredMosquito831"
+  },
+  "homepage": "https://github.com/FiredMosquito831/socialagent",
+  "repository": "https://github.com/FiredMosquito831/socialagent",
+  "keywords": [
+    "social-media",
+    "community",
+    "posting",
+    "content",
+    "x",
+    "reddit",
+    "linkedin",
+    "facebook"
+  ]
+}

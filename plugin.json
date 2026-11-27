@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "socialagent",
+  "displayName": "Social Agent",
+  "version": "1.0.0",
+  "description": "Research-backed social posting skill for X, Reddit, LinkedIn, Facebook and secondary channels. Drafts platform-native posts, adapts one idea, chooses tags, checks drafts, and tracks outcomes with human approval before publishing.",
+  "author": {
+    "name": "FiredMosquito831"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/FiredMosquito831/socialagent",
+  "repository": "https://github.com/FiredMosquito831/socialagent",
+  "keywords": [
+    "social-media",
+    "community",
+    "posting",
+    "content",
+    "x",
+    "reddit",
+    "linkedin",
+    "facebook"
+  ],
+  "suggestedPrompts": [
+    "Use socialagent to draft a post for [platform] about [real subject]. Show the hook options, QA result, and required approvals.",
+    "Use socialagent to adapt [source idea or URL] into native posts for X, Reddit, LinkedIn and Facebook. Do not copy the text between platforms.",
+    "Use socialagent to check the tags and platform rules for this draft: [paste draft]. Report what must change before approval."
+  ],
+  "skills": [
+    "./skills/socialagent"
+  ]
+}
